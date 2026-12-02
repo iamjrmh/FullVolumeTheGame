@@ -6,7 +6,7 @@
    to it. Re-bake with: node tools/bake-changelog.mjs
 */
 window.FV_CHANGELOG = {
- "generated": "2026-11-30T19:35:16.221Z",
+ "generated": "2026-12-02T03:15:49.659Z",
  "repo": "iamjrmh/FullVolumeTheGame",
  "latest": "0.9.8",
  "latestByProduct": {
@@ -88,7 +88,7 @@ window.FV_CHANGELOG = {
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FVC-v0.9.8/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 11
+   "downloads": 13
   },
   {
    "tag": "FV-v0.9.8",
@@ -236,25 +236,25 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "91 MB",
-     "downloads": 29,
+     "downloads": 32,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.8/FullVolumeSetup.exe"
     },
     {
      "name": "FullVolume-macOS.zip",
      "label": "FullVolume for Mac",
      "size": "104 MB",
-     "downloads": 6,
+     "downloads": 7,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.8/FullVolume-macOS.zip"
     },
     {
      "name": "FullVolume-Linux.tar.gz",
      "label": "FullVolume for Linux",
      "size": "79 MB",
-     "downloads": 7,
+     "downloads": 8,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.8/FullVolume-Linux.tar.gz"
     }
    ],
-   "downloads": 42
+   "downloads": 47
   },
   {
    "tag": "FV-v0.9.7",
