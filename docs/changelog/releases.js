@@ -6,7 +6,7 @@
    to it. Re-bake with: node tools/bake-changelog.mjs
 */
 window.FV_CHANGELOG = {
- "generated": "2026-12-04T15:11:11.061Z",
+ "generated": "2026-12-05T15:50:15.823Z",
  "repo": "iamjrmh/FullVolumeTheGame",
  "latest": "0.9.8",
  "latestByProduct": {
@@ -84,11 +84,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeCharterSetup.exe",
      "label": "FullVolumeCharter",
      "size": "20 MB",
-     "downloads": 9,
+     "downloads": 11,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FVC-v0.9.8/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 15
+   "downloads": 17
   },
   {
    "tag": "FV-v0.9.8",
@@ -236,25 +236,25 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "91 MB",
-     "downloads": 40,
+     "downloads": 41,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.8/FullVolumeSetup.exe"
     },
     {
      "name": "FullVolume-macOS.zip",
      "label": "FullVolume for Mac",
      "size": "104 MB",
-     "downloads": 13,
+     "downloads": 14,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.8/FullVolume-macOS.zip"
     },
     {
      "name": "FullVolume-Linux.tar.gz",
      "label": "FullVolume for Linux",
      "size": "79 MB",
-     "downloads": 13,
+     "downloads": 14,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.8/FullVolume-Linux.tar.gz"
     }
    ],
-   "downloads": 66
+   "downloads": 69
   },
   {
    "tag": "FV-v0.9.7",
@@ -306,11 +306,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "107 MB",
-     "downloads": 140,
+     "downloads": 141,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.7/FullVolumeSetup.exe"
     }
    ],
-   "downloads": 140
+   "downloads": 141
   },
   {
    "tag": "FVC-v0.9.7",
@@ -357,11 +357,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeCharterSetup.exe",
      "label": "FullVolumeCharter",
      "size": "18 MB",
-     "downloads": 39,
+     "downloads": 40,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FVC-v0.9.7/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 41
+   "downloads": 43
   },
   {
    "tag": "v0.9.6",
@@ -474,18 +474,18 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "107 MB",
-     "downloads": 8,
+     "downloads": 9,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.6/FullVolumeSetup.exe"
     },
     {
      "name": "FullVolumeCharterSetup.exe",
      "label": "FullVolumeCharter",
      "size": "222 MB",
-     "downloads": 7,
+     "downloads": 8,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.6/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 15
+   "downloads": 17
   },
   {
    "tag": "v0.9.5",
@@ -580,18 +580,18 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "107 MB",
-     "downloads": 11,
+     "downloads": 12,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.5/FullVolumeSetup.exe"
     },
     {
      "name": "FullVolumeCharterSetup.exe",
      "label": "FullVolumeCharter",
      "size": "222 MB",
-     "downloads": 6,
+     "downloads": 7,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.5/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 17
+   "downloads": 19
   },
   {
    "tag": "v0.9.4",
@@ -648,18 +648,18 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "107 MB",
-     "downloads": 6,
+     "downloads": 7,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.4/FullVolumeSetup.exe"
     },
     {
      "name": "FullVolumeCharterSetup.exe",
      "label": "FullVolumeCharter",
      "size": "222 MB",
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.4/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 10
+   "downloads": 12
   },
   {
    "tag": "v0.9.3",
@@ -776,18 +776,18 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "107 MB",
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.3/FullVolumeSetup.exe"
     },
     {
      "name": "FullVolumeCharterSetup.exe",
      "label": "FullVolumeCharter",
      "size": "222 MB",
-     "downloads": 10,
+     "downloads": 11,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.3/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 14
+   "downloads": 16
   },
   {
    "tag": "v0.9.2",
@@ -869,11 +869,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "107 MB",
-     "downloads": 23,
+     "downloads": 24,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.2/FullVolumeSetup.exe"
     }
    ],
-   "downloads": 23
+   "downloads": 24
   },
   {
    "tag": "v0.9.1",
@@ -923,11 +923,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "127 MB",
-     "downloads": 8,
+     "downloads": 9,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.1/FullVolumeSetup.exe"
     }
    ],
-   "downloads": 8
+   "downloads": 9
   },
   {
    "tag": "v0.9.0",
@@ -1054,11 +1054,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeSetup.exe",
      "label": "FullVolume",
      "size": "141 MB",
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/v0.9.0/FullVolumeSetup.exe"
     }
    ],
-   "downloads": 3
+   "downloads": 4
   }
  ]
 };
