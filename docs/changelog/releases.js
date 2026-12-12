@@ -6,7 +6,7 @@
    to it. Re-bake with: node tools/bake-changelog.mjs
 */
 window.FV_CHANGELOG = {
- "generated": "2026-12-11T23:47:59.989Z",
+ "generated": "2026-12-12T22:33:18.801Z",
  "repo": "iamjrmh/FullVolumeTheGame",
  "latest": "0.9.8",
  "latestByProduct": {
@@ -84,11 +84,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolumeCharterSetup.exe",
      "label": "FullVolumeCharter",
      "size": "20 MB",
-     "downloads": 17,
+     "downloads": 18,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FVC-v0.9.8/FullVolumeCharterSetup.exe"
     }
    ],
-   "downloads": 23
+   "downloads": 24
   },
   {
    "tag": "FV-v0.9.8",
@@ -250,11 +250,11 @@ window.FV_CHANGELOG = {
      "name": "FullVolume-Linux.tar.gz",
      "label": "FullVolume for Linux",
      "size": "79 MB",
-     "downloads": 22,
+     "downloads": 23,
      "url": "https://github.com/iamjrmh/FullVolumeTheGame/releases/download/FV-v0.9.8/FullVolume-Linux.tar.gz"
     }
    ],
-   "downloads": 97
+   "downloads": 98
   },
   {
    "tag": "FV-v0.9.7",
