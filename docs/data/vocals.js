@@ -1,8 +1,8 @@
 /* ============================================================
    FULLVOLUME - Marketplace index: vocal charts only.
 
-   10,679 charts, every one of them with a vocals track,
-   collected 2026-12-13T23:18:28Z from Chorus Encore
+   10,683 charts, every one of them with a vocals track,
+   collected 2026-12-20T13:53:16Z from Chorus Encore
    (POST api.enchor.us/search/advanced, hasVocals: true) by
    tools/collect-vocals.py. Re-run it to refresh.
 
@@ -14,10 +14,10 @@
    comes from files.enchor.us/<art>.jpg.
    ============================================================ */
 window.FV_VOCAL_CHARTS = {
-  "generated": "2026-12-13T23:18:28Z",
+  "generated": "2026-12-20T13:53:16Z",
   "source": "enchor",
-  "count": 10679,
-  "found": 10679,
+  "count": 10683,
+  "found": 10683,
   "cols": ["id", "title", "artist", "album", "charter", "genre", "year", "length", "diff", "art", "lyrics", "added"],
   "rows": [
 ["057f98b97668d2621952dff86666a11f","Addicted to Spuds","\"Weird Al\" Yankovic","Polka Party!","Sygenysis + Nunchuck","Novelty",1986,224,2,"27d56db249f499648d7db8c8b256907d",1,"2021-10-21"],
@@ -224,6 +224,8 @@ window.FV_VOCAL_CHARTS = {
 ["d32df03ee83f2ff44ad307ea05fbd4a2","Bitten by the Rattlesnake","Admiral of Black","The Hand of Chaos","RockGamer","Rock",2009,341,2,"5587f953733ad0d29c8fdfb3c27d0655",1,"2024-01-09"],
 ["402016cc808b6f15b51ef3e8ae4ef70d","All Night Radio 【オールナイトレディオ】","Ado","Zanmu","Suc","J-Pop",2023,208,5,"8102deff519cd77546746e83638cb861",1,"2026-07-25"],
 ["feada8ce25f7ff641ae532ffc0adf586","Backlight","Ado","Uta's Songs: One Piece Film Red","Niv47","J-Rock",2022,240,3,"a87c00a40c9428a66670ce79c7e7e498",1,"2026-05-31"],
+["302f96650f69b6b16ae902660a3a5093","La Gata Bajo La Lluvia","Ado","Ado's Utattemita Album 2","Ghostbyob, Suc","Ballad",2026,218,6,"6f5cdc760fbe1a75b02d608feb1c163f",1,"2026-12-18"],
+["289fafebcc3740f29f0b6f95a785d79b","La Gata Bajo La Lluvia","Ado","Ado's Utattemita Album 2","Ghostbyob, Suc","Ballad",2026,218,4,"6f5cdc760fbe1a75b02d608feb1c163f",1,"2026-12-18"],
 ["634fa485d430bdc87b8f06abb17e6f44","New Genesis","Ado","New Genesis (UTA from One Piece Film Red)","Ghostbyob","Pop/Dance/Electronic",2022,231,5,"5c6a0002ca6a25127cc1470fede7404d",1,"2025-08-12"],
 ["50d9df773522d985256f8bc07f65d346","Odo","Ado","Kyougen","Ghostbyob, highfine","Pop/Dance/Electronic",2022,214,6,"2dc87d95c70116a7d83a2048f86ef9ae",1,"2025-08-12"],
 ["3188cb65e0b91be136630f3bb3e6e9fd","ROCKSTAR","Ado","Ado's Best Adobum","Niv47","J-Rock",2025,225,3,"75e0c7a5cecf951459c961379737a393",1,"2026-06-26"],
@@ -1646,6 +1648,7 @@ window.FV_VOCAL_CHARTS = {
 ["fb42c79d5d69a4c92a444b2878f995b5","The Defender","Buckner & Garcia","Pac-Man Fever","OzoneEntertainment","Pop-Rock",1999,256,1,"7fffb4967ce2a6e0338f292119c93fd9",1,"2024-01-09"],
 ["45fd51c8b6e67f2b33dd090a7b873e11","Muéstrame un Poco","Buffalo Mad","Unknown Album","AGLSolutions","Rock",2010,200,3,"5852f9fa09a66193e14b35cfa0a244aa",1,"2024-01-08"],
 ["b02b3d7fefbb032592e97c1fd306f994","For What It's Worth","Buffalo Springfield","Buffalo Springfield","Harmonix","Classic Rock",1967,174,3,"1cb59ee410c51467fcc66562fe34b6d2",1,"2024-01-08"],
+["65b1b7e6a7fbb3169fbf3321e94ffa0a","Bottle Rocket Astronaut","Bug Hunter","Bottle Rocket Astronaut (Single)","Keagan Dunn","Indie",2026,164,3,"d83d4fd7a505293ff4523babed8267f7",1,"2026-12-15"],
 ["bcf5e6fe6b9d687809484c3140b78a49","Guillotine (ギロチン)","BugLug","G.A.G.","Picquerist","J-rock",2012,224,-1,"805e603186bf125808fee32d25893fdd",1,"2022-09-23"],
 ["332cc47be00e32d7ffa123d4c9e9786b","Dance Got Sick! (Part 1) (Thrash Rappcore Version 1) (feat. Dr. D.O.P.E.)","Bulldozer","Dance Got Sick!","Sygenysis","Thrash Metal",1992,243,-1,"6e20cb4d885658dc5a891a96125cac5a",1,"2023-09-16"],
 ["f1009b93ba6105bd2dd644aa2f49d08f","!Temper Temper","Bullet For My Valentine","Temper Temper","FreeStyleGames","Metal",2013,190,-1,"f849675fe29fbf8eca360e0006b59547",1,"2024-03-28"],
@@ -3926,7 +3929,7 @@ window.FV_VOCAL_CHARTS = {
 ["6677618fad76d9eb8c06de4b7a456faa","Hey","Honest Bob and the Factory-to-Dealer Incentives","Second & Eighteen","RockGamer","Indie Rock",2004,174,1,"1a69f07103f9a98b8f9e3a2cb82d0769",1,"2024-01-08"],
 ["5206d0e871c2c601e29cb4ecc7321605","I Don't Want to Hear About Your Crappy Boyfriend","Honest Bob and the Factory-to-Dealer Incentives","Second & Eighteen","RockGamer","Indie Rock",2004,127,3,"1a69f07103f9a98b8f9e3a2cb82d0769",1,"2024-01-08"],
 ["a7e2d6eeb1c045fb0007f289abbc857c","I Get By","Honest Bob and the Factory-to-Dealer Incentives","Second & Eighteen","Harmonix","Rock",2004,261,4,"1a69f07103f9a98b8f9e3a2cb82d0769",1,"2024-01-08"],
-["2ab0deb38134a4d940268dbcced5f58d","Poison Apple Baby","Honey Revenge","Poison Apple Baby (Single)","Keagan Dunn","Pop Rock",2025,197,5,"ab0f88e14382856727edf69f8a7ef940",1,"2026-02-06"],
+["70f959366399b0dbb45c533c132b7741","Poison Apple Baby","Honey Revenge","Poison Apple Baby (Single)","Keagan Dunn","Pop Rock",2025,197,5,"412bbdac96938b7772c4f9b86188249b",1,"2026-09-22"],
 ["a5b713d2d5c463f95cee0825429ef155","Fansa","Honeyworks (Kiryu Coco)","Fansa (Single)","SunnieD_","J-Pop",2021,251,4,"eff6088998126ec042bb72cf3589745d",1,"2026-07-01"],
 ["f851573af8b1406c87b8c5944ca0ad71","Crawling in the Dark","Hoobastank","Hoobastank","Harmonix","Alternative",2001,181,3,"3cca5b18530a06c7b4ab251a255e101f",1,"2024-01-08"],
 ["daa22fb98d5f464234502a3f301cca7b","The Reason","Hoobastank","The Reason","FreeStyleGames","Rock",2004,248,-1,"a930189634c15ddf2308b5f196113149",1,"2024-03-28"],
@@ -5548,6 +5551,7 @@ window.FV_VOCAL_CHARTS = {
 ["ef5d22fa5de88e7fec291f93f177b0dd","Peel Out","Meat Loaf","Dead Ringer","Sygenysis","Rock",1981,375,-1,"685e74b27b2c82e14a4dacfdce8d93a5",1,"2021-10-21"],
 ["572bc1dac422441e0d4f86732f245cbc","Tear Me Down","Meat Loaf","Couldn't Have Said It Better","Sygenysis + Nunchuck","Rock",2003,216,3,"1a6d7f958d324168f8be3bf579dd10e5",1,"2021-10-21"],
 ["60bd6065fc8e805f85fa12bd3c71769c","Backwater","Meat Puppets","Too High to Die","Sygenysis","Alternative Rock",1994,223,-1,"d891a2d72158a9d135243327d3f7ab55",1,"2023-09-16"],
+["392ade067bd728726e04e8d1909fdf23","Hijo de la Luna","Mecano","Entre el cielo y el suelo","Ghostbyob","Pop-Rock",1986,270,3,"3972a358edbd2e7939746cb6c5e500fc",1,"2026-12-18"],
 ["9a6225be4d2f335ec493bde28dee241d","Hijo de la Luna","Mecano","Entre el cielo y el suelo","Ghostbyob","Pop-Rock",1986,270,2,"f5d11c2936c9e7dc775d23088c42999d",1,"2024-02-07"],
 ["6fdb5709176f79b4e37a27719c665ea4","Say It (To My Face)","Meet Me @ The Altar","Past // Present // Future","Raspberriel","Pop Punk",2023,162,-1,"392f15de1264b3ad5d84e142240d288e",1,"2023-09-15"],
 ["bf2c9081366b226e1294084b2b60d90e","My Name's Horatio, You Got Me, You Ain't Got Nobody Else, So Deal With It, and Love It","Mega64","Mega64: The Soundtrack","DLCquickplay","Novelty",2010,102,3,"7ed35e020401da7db00222f10087166e",1,"2024-01-08"],
@@ -9538,7 +9542,7 @@ window.FV_VOCAL_CHARTS = {
 ["bd651f435a1129a3a116d8f24e452d20","Feather Pluckn","The Presidents of the United States of America","The Presidents of the United States of America","Harmonix","Pop Rock",1995,182,3,"714524f72361fb39af3563d22ee2472d",1,"2024-01-08"],
 ["cfb87fa81a85c1d8097a6ef77842c96a","Ladybug","The Presidents of the United States of America","These Are the Good Times People","Harmonix","Pop Rock",2008,158,3,"369b0c37f4df5eaadb498d922860126f",1,"2024-01-08"],
 ["c03ad46ad5b44c6cad4c238b18b7917a","Lump","The Presidents of the United States of America","The Presidents of the United States of America","Harmonix","Pop/Rock",1995,136,0,"714524f72361fb39af3563d22ee2472d",1,"2024-01-08"],
-["c151713d00236a29f2fc150ef1623334","Peaches","The Presidents of the United States of America","The Presidents of the United States of America","Chainsaw Octopus","Alternative Rock",1995,171,3,"3bb97bb2f6a6c44ce7eaf92c1b07cf92",1,"2026-12-05"],
+["f5e1343d154b29016e46fa8f6ea25ca1","Peaches","The Presidents of the United States of America","The Presidents of the United States of America","Chainsaw Octopus","Alternative Rock",1995,171,3,"3bb97bb2f6a6c44ce7eaf92c1b07cf92",1,"2026-12-16"],
 ["4f41df8742a63b7eccc7ed9bb764bad3","Blue Christmas","The Pretenders","Holiday EP","Harmonix","Rock",2008,153,2,"7177e11475719d345a46b811467bd341",1,"2024-01-08"],
 ["ca4db7d20e91310479c0bd4c8d2ab453","Middle of the Road","The Pretenders","Learning to Crawl","Raspberriel","New Wave",1984,256,-1,"e216160318fb50f7b335b847b3dac85c",1,"2023-09-16"],
 ["6e551aebeaecdec7a17042a2f9e03d1b","Precious","The Pretenders","Pretenders","Harmonix","Punk",1980,219,5,"78aa969a8ef590393f96c32e5e751f88",1,"2024-01-08"],
